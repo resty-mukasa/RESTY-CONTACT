@@ -1,0 +1,173 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color:greenyellow;
+  color: white;
+  background-image: url('../IMAGE/elepant.jpg');
+  background-size: cover;       
+  background-repeat: no-repeat;  
+  background-position: center; 
+
+}
+
+header {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+nav ul {
+  list-style: none;
+  background-color: green;
+  padding: 10px;
+  text-align: center;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a.active, nav ul li a:hover {
+  color: yellow;
+}
+
+
+button {
+  padding: 10px 20px;
+  background-color: yellow;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.place {
+  width: 30%;
+  background-color: white;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  padding: 10px;
+}
+
+.place img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.form-section {
+  text-align: center;
+  padding: 40px;
+}
+
+.inputs {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.inputs form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+}
+
+.inputs label {
+  color: white;
+  width: 80%;
+  max-width: 400px;
+  text-align: left;
+  align-self: center;
+}
+
+.inputs input, .inputs textarea, .inputs select {
+  width: 80%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #333;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+select {
+  background-color: white;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: green;
+  color: white;
+}
+#message{
+  height: 5rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  nav ul {
+    padding: 20px 0;
+  }
+
+  .inputs {
+    padding: 20px;
+  }
+
+  .inputs input, .inputs textarea, .inputs select {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 15px 0;
+  }
+
+  .form-section {
+    padding: 20px 15px;
+  }
+
+  .inputs {
+    padding: 15px;
+  }
+
+  .inputs input, .inputs textarea, .inputs select {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
